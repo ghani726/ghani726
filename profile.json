@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "ghani726",
-  "seed": "#032B3C",
+  "seed": "#05222D",
   "seedFromAvatar": true,
   "scheme": "vibrant",
   "motion": true,
@@ -20,18 +20,22 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Muhammad Ghani Ul Hassan",
+    "name": "Ghani",
     "subtitle": "I build Full Stack apps and tools.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Rawalpindi, Pakistan"
+        "label": "Pakistan"
       },
       {
         "icon": "code",
         "label": "TypeScript · Python"
+      },
+      {
+        "icon": "brand:fedora",
+        "label": "Fedora 45"
       }
     ]
   },
