@@ -1,73 +1,25 @@
-# 💫 About Me
+<div align="center">
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ghani726&label=PROFILE%20VIEWS&color=6750A4&style=for-the-badge" alt="ghani726" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Muhammad Ghani Ul Hassan"></picture>
 
-<p align="left">
-  <strong>I am a frontend engineer</strong> dedicated to crafting responsive web experiences and mastering modern ecosystem architectures. Outside of writing clean code, I enjoy optimizing custom PC hardware configurations, tuning Linux distributions, and contributing to open-source environments.
-</p>
+<a href="https://www.facebook.com/ghani726"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="auto" alt="facebook"></picture></a>&nbsp;<a href="https://www.instagram.com/ghani726x"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="auto" alt="instagram"></picture></a>
 
-### 🎯 Current Status
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-- **🔭 Core Focus** — Engineering fluid responsive web applications & elevating frontend systems.
-- **🌱 Active Learning** — Deepening expertise in the MERN stack (`MongoDB`, `Express`, `React`, `Node.js`) and architecting strict `Tailwind CSS` workflows.
-- **👯 Collaboration** — Open to intermediate open-source web applications, specifically React-centric ecosystems.
-- **🤝 Growth Areas** — Refining state management state machines and advanced React lifecycle patterns.
-- **💬 Technical Jamming** — Hit me up to talk about HTML, CSS, JavaScript, responsive architecture, or PC hardware layouts.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-## 🌐 Connect With Me
+<a href="https://github.com/ghani726/nexnotes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nexnotes-dark.svg"><img src="assets/project-nexnotes-light.svg" width="49%" alt="nexnotes"></picture></a>&nbsp;<a href="https://github.com/ghani726/nexspent-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nexspent-frontend-dark.svg"><img src="assets/project-nexspent-frontend-light.svg" width="49%" alt="nexspent-frontend"></picture></a>
 
-<p align="left">
-  <a href="https://www.facebook.com/ghani726" target="_blank">
-    <img src="https://play-lh.googleusercontent.com/KCMTYuiTrKom4Vyf0G4foetVOwhKWzNbHWumV73IXexAIy5TTgZipL52WTt8ICL-oIo" height="50" width="50" alt="Facebook" style="margin-right: 10px;" />
-  </a>
-  <a href="https://instagram.com/ghani726" target="_blank">
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Instagram.svg" height="50" width="50" alt="Instagram" style="margin-right: 10px;" />
-  </a>
-  <a href="mailto:ghani726@outlook.com">
-    <img src="https://play-lh.googleusercontent.com/cQ6W3fn_i56tK1PDQZlKvpuggupXR-kGyzwCtF1vYw-wK9FS3YDVUTnpfEvpbWXXuqH6aJ1JRD_t5bfAyCD4" height="50" width="50" alt="Outlook" />
-  </a>
-</p>
+<a href="https://github.com/ghani726/nexspent-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nexspent-backend-dark.svg"><img src="assets/project-nexspent-backend-light.svg" width="49%" alt="nexspent-backend"></picture></a>&nbsp;<a href="https://github.com/ghani726/umji-notes-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-umji-notes-frontend-dark.svg"><img src="assets/project-umji-notes-frontend-light.svg" width="49%" alt="umji-notes-frontend"></picture></a>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-## 💻 Tech Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-### 🚀 Languages & Core Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="Core Languages" />
-</p>
+<a href="https://github.com/ghani726?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
 
-### 🛠️ Frameworks & Productivity
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,vite,canva" alt="Frameworks and Tools" />
-</p>
+<a href="https://metawka.github.io/expressive-profile/?from=ghani726"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-### 🌐 Backend & Database (In Progress)
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend Stack" />
-</p>
-
----
-
-<!-- ## 📊 Analytics Dashboard
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=ghani726&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" height="180px" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ghani726&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" height="180px" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ghani726&theme=dark&hide_border=false" alt="GitHub Streak" />
-</p>
-
----
--->
-
-### ✍️ Production Lore
-<p align="left" style="width:100%">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
-</p>
+</div>

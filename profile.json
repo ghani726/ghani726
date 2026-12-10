@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "login": "ghani726",
+  "seed": "#032B3C",
+  "seedFromAvatar": true,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "wave",
+    "projects",
+    "stats",
+    "streak",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Muhammad Ghani Ul Hassan",
+    "subtitle": "I build Full Stack apps and tools.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Rawalpindi, Pakistan"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer and student"
+      },
+      {
+        "icon": "code",
+        "label": "Mostly Full Stack"
+      },
+      {
+        "icon": "service_toolbox",
+        "label": "Systems and engineering"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          }
+        ]
+      },
+      {
+        "title": "Frameworks & Libraries",
+        "items": [
+          {
+            "icon": "brand:nextdotjs",
+            "label": "NextJS"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:express",
+            "label": "Express"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind"
+          },
+          {
+            "icon": "brand:shadcnui",
+            "label": "Shadcn UI"
+          }
+        ]
+      },
+      {
+        "title": "Databases & ORMs",
+        "items": [
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:mongodb",
+            "label": "MongoDB"
+          },
+          {
+            "icon": "brand:prisma",
+            "label": "Prisma"
+          },
+          {
+            "icon": "brand:mongoosedotws",
+            "label": "Mongoose"
+          }
+        ]
+      },
+      {
+        "title": "Runtimes",
+        "items": [
+          {
+            "icon": "brand:nodedotjs",
+            "label": "NodeJS"
+          },
+          {
+            "icon": "brand:bun",
+            "label": "Bun"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "Github"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:fedora",
+            "label": "Fedora"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "nexnotes",
+      "nexspent-frontend",
+      "nexspent-backend",
+      "umji-notes-frontend"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:facebook",
+        "url": "https://www.facebook.com/ghani726"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/ghani726x"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": false
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
