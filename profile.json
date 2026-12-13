@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "ghani726",
-  "seed": "#05222D",
+  "seed": "#5D2BFF",
   "seedFromAvatar": true,
   "scheme": "vibrant",
   "motion": true,
@@ -31,7 +31,7 @@
       },
       {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "TS · Python"
       },
       {
         "icon": "brand:fedora",
@@ -163,12 +163,20 @@
             "label": "Bash"
           },
           {
+            "icon": "brand:redis",
+            "label": "Redis"
+          },
+          {
             "icon": "brand:docker",
             "label": "Docker"
           },
           {
-            "icon": "brand:fedora",
-            "label": "Fedora"
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:github",
+            "label": ""
           }
         ]
       }
@@ -212,6 +220,10 @@
       {
         "icon": "brand:instagram",
         "url": "https://www.instagram.com/ghani726x"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "ghani726"
       }
     ],
     "variant": "chip",
