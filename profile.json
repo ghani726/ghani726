@@ -173,10 +173,6 @@
           {
             "icon": "brand:linux",
             "label": "Linux"
-          },
-          {
-            "icon": "brand:github",
-            "label": ""
           }
         ]
       }
