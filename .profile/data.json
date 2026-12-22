@@ -1,5 +1,5 @@
 {
- "key": "5ff7af29",
+ "key": "807b972e",
  "stars": 0,
  "contributions": 133,
  "repos": 7,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "TypeScript",
-   1888515
+   1893788
   ],
   [
    "JavaScript",
@@ -106,9 +106,13 @@
    {
     "c": 6,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
