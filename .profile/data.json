@@ -1,5 +1,5 @@
 {
- "key": "cbf586ca",
+ "key": "69633fcb",
  "stars": 0,
  "contributions": 146,
  "repos": 7,
@@ -126,9 +126,13 @@
    {
     "c": 2,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
